@@ -1,5 +1,3 @@
-# REST vs RESTful
-
 REST เป็น "รูปแบบสถาปัตยกรรม" ที่ใช้ประโยชน์จากเทคโนโลยี Web protocol เพื่อใช้ในการสร้าง Web Service ในขณะที่ RESTful คือ Web Service ที่ใช้ REST เป็น Architecture ประกอบไปด้วย Client และ Server
 
 ## REST Architecture Properties
