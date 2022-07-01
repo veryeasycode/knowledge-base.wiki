@@ -1,7 +1,7 @@
-## Theory
+## 📖Theory
 REST เป็น "รูปแบบสถาปัตยกรรม" ที่ใช้ประโยชน์จากเทคโนโลยี Web protocol เพื่อใช้ในการสร้าง Web Service ในขณะที่ RESTful คือ Web Service ที่ใช้ REST เป็น Architecture ประกอบไปด้วย Client และ Server
 
-### REST Architecture Properties
+### 👷🏼‍♂️REST Architecture Properties
 
 1. Performance - ทำงานได้ดี
 2. Scalability - ขยายออกเพื่อรองรับงานที่หนักขึ้น
@@ -11,7 +11,7 @@ REST เป็น "รูปแบบสถาปัตยกรรม" ที�
 6. Portability - ย้ายไปทำงานบน Environment อื่นได้ง่าย
 7. Reliability - การทำงานล้มเหลวยาก
 
-### Architectural constraints of RESTful API
+### 🌏Architectural constraints of RESTful API
 
 1. Client-server architecture - Client ไม่จำเป็นต้องรู้ Logic ของ Server
 2. Statelessness - ทำงานลักษณะ Request-Response
@@ -24,11 +24,13 @@ REST เป็น "รูปแบบสถาปัตยกรรม" ที�
    3. **Self-descriptive Messages** - You use standard MIME types and (standard) [RDF vocabs](https://developer.mozilla.org/en-US/docs/Glossary/RDF) to make messages self-descriptive. So the client can find the data by checking the semantics, and it doesn't have to know the application-specific data structure the service uses.
    4. **Hypermedia as the Engine of Application State (HATEOAS)** - You use hyperlinks and possibly [URI templates](https://en.wikipedia.org/wiki/URI_Template) to decouple the client from the application-specific URI structure. You can annotate these hyperlinks with semantics e.g. [IANA link relations](https://www.iana.org/assignments/link-relations/link-relations.xhtml), so the client will understand what they mean.
 
+[อ่านต่อสำหรับสายลึก 😓](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_7)
+
 > Source: [Sakul Montha, _REST กับ RESTful API ต่างกันนะรู้ยัง_,Jun 1, 2019, Medium](https://iamgique.medium.com/2c70c42990e3)
-> and [restcookbook](https://restcookbook.com/)
+> and [_What is the code-on-demand constraint, and why is it an optional constraint?_, restcookbook](https://restcookbook.com/Basics/codeondemand/)
 > and [Parzh from Ukraine, _REST - What exactly is meant by Uniform Interface?_, Sep 25, 2014, Stack Overflow](https://stackoverflow.com/questions/25172600)
 
-## Practice
+## 💯Practice
 
 Not REST (ps. it actually is RPC style)
 ```
