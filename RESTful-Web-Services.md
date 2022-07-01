@@ -1,6 +1,6 @@
-# Introduction
+# REST vs RESTful
 
-REST เป็น "รูปแบบสถาปัตยกรรม" ที่ใช้ประโยชน์จากเทคโนโลยี Web protocol เพื่อใช้ในการสร้าง Web Service.
+REST เป็น "รูปแบบสถาปัตยกรรม" ที่ใช้ประโยชน์จากเทคโนโลยี Web protocol เพื่อใช้ในการสร้าง Web Service ในขณะที่ RESTful คือ Web Service ที่ใช้ REST เป็น Architecture ประกอบไปด้วย Client และ Server
 
 ## REST Architecture Properties
 
@@ -12,8 +12,19 @@ REST เป็น "รูปแบบสถาปัตยกรรม" ที�
 6. Portability - ย้ายไปทำงานบน Environment อื่นได้ง่าย
 7. Reliability - การทำงานล้มเหลวยาก
 
-## RESTful Web Service
+## Architectural constraints of RESTful API
 
-Web Service ที่ใช้ REST เป็น Architecture
+1. Client-server architecture - Client ไม่จำเป็นต้องรู้ Logic ของ Server
+2. Statelessness - ทำงานลักษณะ Request-Response
+3. Cacheability - สามารถ cache response ได้ การ Response จะต้องสามารถกำหนดได้ว่าจะ Cache หรือไม่
+4. Layered system - ทำงานเป็น Heirachy โดยกำหนดแต่ละ Level ด้วยลักษณะการทำงาน
+5. Code on demand (optional) - ไม่พยายาม encrypt วิธีการเรียกใช้งานเพื่อเปิดโอกาสให้นำไปพัฒนาเป็น code ใหม่ได้
+6. Uniform interface - มีการอธิบาย interface ที่ใช้รับ-ส่งข้อมูลอย่างชัดเจน
+   1. **Identification of resources** - You use the URI (IRI) standard to identify a resource. In this case, a resource is a web document.
+   2. **Manipulation of Resources Through Representations** - You use the HTTP standard to describe communication. So for example GET means that you want to retrieve data about the URI-identified resource. You can describe an operation with an HTTP method and a URI.
+   3. **Self-descriptive Messages** - You use standard MIME types and (standard) [RDF vocabs](https://developer.mozilla.org/en-US/docs/Glossary/RDF) to make messages self-descriptive. So the client can find the data by checking the semantics, and it doesn't have to know the application-specific data structure the service uses.
+   4. **Hypermedia as the Engine of Application State (HATEOAS)** - You use hyperlinks and possibly [URI templates](https://en.wikipedia.org/wiki/URI_Template) to decouple the client from the application-specific URI structure. You can annotate these hyperlinks with semantics e.g. [IANA link relations](https://www.iana.org/assignments/link-relations/link-relations.xhtml), so the client will understand what they mean.
 
-source: [Sakul Montha, _REST กับ RESTful API ต่างกันนะรู้ยัง_,Jun 1, 2019, Medium](https://iamgique.medium.com/2c70c42990e3)
+> Source: [Sakul Montha, _REST กับ RESTful API ต่างกันนะรู้ยัง_,Jun 1, 2019, Medium](https://iamgique.medium.com/2c70c42990e3)
+> and [restcookbook](https://restcookbook.com/)
+> and [Parzh from Ukraine, _REST - What exactly is meant by Uniform Interface?_, Sep 25, 2014, Stack Overflow](https://stackoverflow.com/questions/25172600)
