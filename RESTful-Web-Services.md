@@ -1,4 +1,4 @@
-## Introduction
+## Theory
 REST เป็น "รูปแบบสถาปัตยกรรม" ที่ใช้ประโยชน์จากเทคโนโลยี Web protocol เพื่อใช้ในการสร้าง Web Service ในขณะที่ RESTful คือ Web Service ที่ใช้ REST เป็น Architecture ประกอบไปด้วย Client และ Server
 
 ### REST Architecture Properties
@@ -27,3 +27,38 @@ REST เป็น "รูปแบบสถาปัตยกรรม" ที�
 > Source: [Sakul Montha, _REST กับ RESTful API ต่างกันนะรู้ยัง_,Jun 1, 2019, Medium](https://iamgique.medium.com/2c70c42990e3)
 > and [restcookbook](https://restcookbook.com/)
 > and [Parzh from Ukraine, _REST - What exactly is meant by Uniform Interface?_, Sep 25, 2014, Stack Overflow](https://stackoverflow.com/questions/25172600)
+
+## Practice
+
+Not REST (ps. it actually is RPC style)
+```
+POST /inventory HTTP/1.1
+{
+  "NewItem": {
+    "name": "new item",
+    "price": "9.99",
+    "id": "1001"
+  }
+}
+
+POST /inventory HTTP/1.1
+{
+  "ItemRequest": {
+    "id": "1001"
+  }
+}
+```
+
+REST (using HTTP verbs to correspond directly to the activity on the data.)
+```
+POST /item HTTP/1.1
+{
+  "Item": {
+    "name": "new item",
+    "price": "9.99",
+    "id": "1001"
+  }
+}
+
+GET /item/1001 HTTP/1.1  
+```
