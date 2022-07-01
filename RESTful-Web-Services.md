@@ -1,6 +1,7 @@
+## Introduction
 REST เป็น "รูปแบบสถาปัตยกรรม" ที่ใช้ประโยชน์จากเทคโนโลยี Web protocol เพื่อใช้ในการสร้าง Web Service ในขณะที่ RESTful คือ Web Service ที่ใช้ REST เป็น Architecture ประกอบไปด้วย Client และ Server
 
-## REST Architecture Properties
+### REST Architecture Properties
 
 1. Performance - ทำงานได้ดี
 2. Scalability - ขยายออกเพื่อรองรับงานที่หนักขึ้น
@@ -10,7 +11,7 @@ REST เป็น "รูปแบบสถาปัตยกรรม" ที�
 6. Portability - ย้ายไปทำงานบน Environment อื่นได้ง่าย
 7. Reliability - การทำงานล้มเหลวยาก
 
-## Architectural constraints of RESTful API
+### Architectural constraints of RESTful API
 
 1. Client-server architecture - Client ไม่จำเป็นต้องรู้ Logic ของ Server
 2. Statelessness - ทำงานลักษณะ Request-Response
