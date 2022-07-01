@@ -24,7 +24,8 @@ REST เป็น "รูปแบบสถาปัตยกรรม" ที�
    3. **Self-descriptive Messages** - You use standard MIME types and (standard) [RDF vocabs](https://developer.mozilla.org/en-US/docs/Glossary/RDF) to make messages self-descriptive. So the client can find the data by checking the semantics, and it doesn't have to know the application-specific data structure the service uses.
    4. **Hypermedia as the Engine of Application State (HATEOAS)** - You use hyperlinks and possibly [URI templates](https://en.wikipedia.org/wiki/URI_Template) to decouple the client from the application-specific URI structure. You can annotate these hyperlinks with semantics e.g. [IANA link relations](https://www.iana.org/assignments/link-relations/link-relations.xhtml), so the client will understand what they mean.
 
-[อ่านต่อสำหรับสายลึก 😓](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_7)
+อ่านต่อสำหรับสายลึก 👉🏼👉🏼 [Fielding, Roy Thomas, _Architectural Styles and
+the Design of Network-based Software Architectures_, Doctoral dissertation, University of California, Irvine, 2000.](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 
 > Source: [Sakul Montha, _REST กับ RESTful API ต่างกันนะรู้ยัง_,Jun 1, 2019, Medium](https://iamgique.medium.com/2c70c42990e3)
 > and [_What is the code-on-demand constraint, and why is it an optional constraint?_, restcookbook](https://restcookbook.com/Basics/codeondemand/)
