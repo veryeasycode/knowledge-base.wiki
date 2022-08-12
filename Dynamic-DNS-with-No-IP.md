@@ -4,11 +4,13 @@ You will be able to install No-IP.com’s DUC on Ubuntu in just a few minutes wi
 
 Once you have opened your Terminal window, log in as the “root” user. You can become the root user from the command line by entering “sudo -s” followed by the root password on your machine.
 
-1. cd /usr/local/src/
-2. wget http://www.noip.com/client/linux/noip-duc-linux.tar.gz
-3. tar xf noip-duc-linux.tar.gz
-4. cd noip-2.1.9-1/
-5. make install
+```shell
+cd /usr/local/src/
+wget http://www.noip.com/client/linux/noip-duc-linux.tar.gz
+tar xf noip-duc-linux.tar.gz
+cd noip-2.1.9-1/
+make install
+```
 
 You will then be prompted to log in with your No-IP account username and password.
 
@@ -16,9 +18,22 @@ If you get “make not found” or “missing gcc” then you do not have the gc
 
 **To Configure the Client**
 
-
-
+As root again (or with sudo) issue the below command:
+```shell
+/usr/local/bin/noip2 -C # dash capital C, this will create the default config file
 ```
+
+You will then be prompted for your No-IP username and password, as well as the hostnames you wish to update. Be careful, one of the questions is “Do you wish to update ALL hosts.” If answered incorrectly, this could effect hostnames in your account that are pointing at other locations.
+
+Now that the client is installed and configured, you just need to launch it. Simply issue this final command to launch the client in the background.
+
+```shell
+/usr/local/bin/noip2
+```
+
+Read the README file in the no-ip-2.1.9 folder for instructions on how to make the client run at startup.
+
+```shell
 # noip2.service
 # Simple No-ip.com Dynamic DNS Updater
 #
@@ -49,3 +64,15 @@ ExecStart=/usr/local/bin/noip2
 Restart=always
 Type=forking
 ```
+
+
+This varies depending on what Linux distribution you are running. Typically, to run the client at startup you will use:
+
+```shell
+systemctl enable noip2.service # start on boot
+systemctl start noip2.service # start immediately
+systemctl status noip2.service # for status
+```
+source:
+1. [How to Install the Linux Dynamic Update Client on Ubuntu](https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/)
+2. [NathanGiesbrecht/noip2.service](https://gist.github.com/NathanGiesbrecht/da6560f21e55178bcea7fdd9ca2e39b5)
