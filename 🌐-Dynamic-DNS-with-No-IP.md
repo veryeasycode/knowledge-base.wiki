@@ -1,4 +1,4 @@
-# Setup the client
+# 📦 Setup the client
 
 You will be able to install No-IP.com’s DUC on Ubuntu in just a few minutes with Terminal.
 
@@ -30,7 +30,7 @@ Now that the client is installed and configured, you just need to launch it. Sim
 ```shell
 /usr/local/bin/noip2
 ```
-# Start on Boot
+# ⤴️ Start on Boot
 
 Read the README file in the no-ip-2.1.9 folder for instructions on how to make the client run at startup.
 
